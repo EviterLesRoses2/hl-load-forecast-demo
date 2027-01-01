@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Heuristic Learning for Load Forecasting · Live CPU Showcase</title>
     <link
       rel="icon"
@@ -19,17 +19,24 @@
       html, body, #root {
         margin: 0;
         padding: 0;
-        width: 100vw;
-        height: 100dvh;
-        overflow: hidden;
+        width: 100%;
+        min-height: 100dvh;
+        overflow-x: hidden;
         background-color: #070a10;
         color: #f3efe6;
       }
+      @media (min-width: 1024px) {
+        html, body, #root {
+          width: 100vw;
+          height: 100dvh;
+          overflow: hidden;
+        }
+      }
     </style>
-    <script type="module" crossorigin src="./static/index-DhojyMcO.js"></script>
+    <script type="module" crossorigin src="./static/index-BHjg_qui.js"></script>
     <link rel="modulepreload" crossorigin href="./static/react-C8w-UNLI.js">
     <link rel="modulepreload" crossorigin href="./static/echarts-BSATYStv.js">
-    <link rel="stylesheet" crossorigin href="./static/index-CFY9hIfv.css">
+    <link rel="stylesheet" crossorigin href="./static/index-Evkp8j2H.css">
   </head>
   <body>
     <div id="root"></div>
